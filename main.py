@@ -299,7 +299,7 @@ for sx, sy, s in ((770, 96, 1.0), (878, 128, 0.8)):
         pts.append((sx + 26 * s * math.sin(t * math.pi * 1.6),
                     sy + 54 * s * (1 - t)))
     stroke(pts, 9, C("#ffffff"), 190)
-sparkle(196, 240, 30, C("#ffb84d"))
+sparkle(196, 240, 34, C("#ffb84d"))
 sparkle(872, 430, 24, C("#ffb84d"))
 sparkle(150, 470, 20, C("#ffcf87"))
 # a few flour motes drifting off the robot
